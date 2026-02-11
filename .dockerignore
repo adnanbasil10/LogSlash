@@ -1,0 +1,14 @@
+# Ignore build artifacts
+target/
+*.exe
+*.pdb
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

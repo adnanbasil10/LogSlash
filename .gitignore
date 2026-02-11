@@ -1,0 +1,17 @@
+# Rust
+/target
+Cargo.lock
+**/*.rs.bk
+
+# IDE
+.vscode
+.idea
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/
+*.log
